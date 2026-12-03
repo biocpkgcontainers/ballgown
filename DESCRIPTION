@@ -4,7 +4,9 @@ Authors@R: c(person("Jack", "Fu", role=c("aut"), email="jmfu@jhsph.edu"),
     email="alyssa.frazee@gmail.com"), person("Leonardo", "Collado-Torres",
     role=c("aut"), email="lcollado@jhu.edu"), person(c("Andrew", "E."),
     "Jaffe", role=c("aut")), person(c("Jeffrey", "T."), "Leek", role=c("aut",
-    "ths"), email="jtleek@gmail.com"))
+    "ths"), email="jtleek@gmail.com"),
+    person("Software", "Sustainability", role = "ctb", email = "sustainability-wg@bioconductor.org")
+    )
 Version: 2.47.0
 License: Artistic-2.0
 Title: Flexible, isoform-level differential expression analysis
