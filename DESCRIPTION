@@ -7,7 +7,7 @@ Authors@R: c(person("Jack", "Fu", role=c("aut"), email="jmfu@jhsph.edu"),
     "ths"), email="jtleek@gmail.com"),
     person("Software", "Sustainability", role = "ctb", email = "sustainability-wg@bioconductor.org")
     )
-Version: 2.47.0
+Version: 2.47.1
 License: Artistic-2.0
 Title: Flexible, isoform-level differential expression analysis
 Description: Tools for statistical analysis of assembled transcriptomes,
